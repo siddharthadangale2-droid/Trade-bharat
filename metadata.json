@@ -1,0 +1,6 @@
+{
+  "name": "TradeBharat",
+  "description": "Global B2B import-export marketplace connecting Indian and international buyers, sellers, and manufacturers. A Product of Adangale Group.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
